@@ -1,0 +1,81 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = cnkt_231220914_de02
+build_property.RootNamespace = cnkt_231220914_de02
+build_property.ProjectDir = D:\LinhTinh\cnkt_231220914_de02\cnkt_231220914_de02\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\LinhTinh\cnkt_231220914_de02\cnkt_231220914_de02
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/LinhTinh/cnkt_231220914_de02/cnkt_231220914_de02/Views/CnktCatalogs/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ25rdENhdGFsb2dzXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/LinhTinh/cnkt_231220914_de02/cnkt_231220914_de02/Views/CnktCatalogs/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ25rdENhdGFsb2dzXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/LinhTinh/cnkt_231220914_de02/cnkt_231220914_de02/Views/CnktCatalogs/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ25rdENhdGFsb2dzXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/LinhTinh/cnkt_231220914_de02/cnkt_231220914_de02/Views/CnktCatalogs/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ25rdENhdGFsb2dzXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/LinhTinh/cnkt_231220914_de02/cnkt_231220914_de02/Views/CnktCatalogs/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ25rdENhdGFsb2dzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/LinhTinh/cnkt_231220914_de02/cnkt_231220914_de02/Views/cnktHome/cnktAbout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcY25rdEhvbWVcY25rdEFib3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/LinhTinh/cnkt_231220914_de02/cnkt_231220914_de02/Views/cnktHome/cnktIndex.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcY25rdEhvbWVcY25rdEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/LinhTinh/cnkt_231220914_de02/cnkt_231220914_de02/Views/cnktHome/cnktPrivacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcY25rdEhvbWVcY25rdFByaXZhY3kuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/LinhTinh/cnkt_231220914_de02/cnkt_231220914_de02/Views/Shared/cnktError.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXGNua3RFcnJvci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/LinhTinh/cnkt_231220914_de02/cnkt_231220914_de02/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/LinhTinh/cnkt_231220914_de02/cnkt_231220914_de02/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/LinhTinh/cnkt_231220914_de02/cnkt_231220914_de02/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/LinhTinh/cnkt_231220914_de02/cnkt_231220914_de02/Views/Shared/_cnktLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9jbmt0TGF5b3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = b-gajnln2r3f

@@ -1,0 +1,187 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\LinhTinh\\cnkt_231220914_de02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C9DDD368-0F59-4FA0-A9D6-F59E33718E3D}|cnkt_231220914_de02\\cnkt_231220914_de02.csproj|d:\\linhtinh\\cnkt_231220914_de02\\cnkt_231220914_de02\\controllers\\cnktcatalogscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9DDD368-0F59-4FA0-A9D6-F59E33718E3D}|cnkt_231220914_de02\\cnkt_231220914_de02.csproj|solutionrelative:cnkt_231220914_de02\\controllers\\cnktcatalogscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9DDD368-0F59-4FA0-A9D6-F59E33718E3D}|cnkt_231220914_de02\\cnkt_231220914_de02.csproj|d:\\linhtinh\\cnkt_231220914_de02\\cnkt_231220914_de02\\models\\chunguyenkhanhthien231220914de02context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9DDD368-0F59-4FA0-A9D6-F59E33718E3D}|cnkt_231220914_de02\\cnkt_231220914_de02.csproj|solutionrelative:cnkt_231220914_de02\\models\\chunguyenkhanhthien231220914de02context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9DDD368-0F59-4FA0-A9D6-F59E33718E3D}|cnkt_231220914_de02\\cnkt_231220914_de02.csproj|d:\\linhtinh\\cnkt_231220914_de02\\cnkt_231220914_de02\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C9DDD368-0F59-4FA0-A9D6-F59E33718E3D}|cnkt_231220914_de02\\cnkt_231220914_de02.csproj|solutionrelative:cnkt_231220914_de02\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9DDD368-0F59-4FA0-A9D6-F59E33718E3D}|cnkt_231220914_de02\\cnkt_231220914_de02.csproj|d:\\linhtinh\\cnkt_231220914_de02\\cnkt_231220914_de02\\views\\cnkthome\\cnktabout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C9DDD368-0F59-4FA0-A9D6-F59E33718E3D}|cnkt_231220914_de02\\cnkt_231220914_de02.csproj|solutionrelative:cnkt_231220914_de02\\views\\cnkthome\\cnktabout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9DDD368-0F59-4FA0-A9D6-F59E33718E3D}|cnkt_231220914_de02\\cnkt_231220914_de02.csproj|d:\\linhtinh\\cnkt_231220914_de02\\cnkt_231220914_de02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9DDD368-0F59-4FA0-A9D6-F59E33718E3D}|cnkt_231220914_de02\\cnkt_231220914_de02.csproj|solutionrelative:cnkt_231220914_de02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9DDD368-0F59-4FA0-A9D6-F59E33718E3D}|cnkt_231220914_de02\\cnkt_231220914_de02.csproj|d:\\linhtinh\\cnkt_231220914_de02\\cnkt_231220914_de02\\cnkt_231220914_de02.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C9DDD368-0F59-4FA0-A9D6-F59E33718E3D}|cnkt_231220914_de02\\cnkt_231220914_de02.csproj|solutionrelative:cnkt_231220914_de02\\cnkt_231220914_de02.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9DDD368-0F59-4FA0-A9D6-F59E33718E3D}|cnkt_231220914_de02\\cnkt_231220914_de02.csproj|d:\\linhtinh\\cnkt_231220914_de02\\cnkt_231220914_de02\\controllers\\cnkthomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9DDD368-0F59-4FA0-A9D6-F59E33718E3D}|cnkt_231220914_de02\\cnkt_231220914_de02.csproj|solutionrelative:cnkt_231220914_de02\\controllers\\cnkthomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9DDD368-0F59-4FA0-A9D6-F59E33718E3D}|cnkt_231220914_de02\\cnkt_231220914_de02.csproj|d:\\linhtinh\\cnkt_231220914_de02\\cnkt_231220914_de02\\views\\shared\\_cnktlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C9DDD368-0F59-4FA0-A9D6-F59E33718E3D}|cnkt_231220914_de02\\cnkt_231220914_de02.csproj|solutionrelative:cnkt_231220914_de02\\views\\shared\\_cnktlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9DDD368-0F59-4FA0-A9D6-F59E33718E3D}|cnkt_231220914_de02\\cnkt_231220914_de02.csproj|d:\\linhtinh\\cnkt_231220914_de02\\cnkt_231220914_de02\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C9DDD368-0F59-4FA0-A9D6-F59E33718E3D}|cnkt_231220914_de02\\cnkt_231220914_de02.csproj|solutionrelative:cnkt_231220914_de02\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 266,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CnktCatalogsController.cs",
+              "DocumentMoniker": "D:\\LinhTinh\\cnkt_231220914_de02\\cnkt_231220914_de02\\Controllers\\CnktCatalogsController.cs",
+              "RelativeDocumentMoniker": "cnkt_231220914_de02\\Controllers\\CnktCatalogsController.cs",
+              "ToolTip": "D:\\LinhTinh\\cnkt_231220914_de02\\cnkt_231220914_de02\\Controllers\\CnktCatalogsController.cs",
+              "RelativeToolTip": "cnkt_231220914_de02\\Controllers\\CnktCatalogsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T03:45:45.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChuNguyenKhanhThien231220914De02Context.cs",
+              "DocumentMoniker": "D:\\LinhTinh\\cnkt_231220914_de02\\cnkt_231220914_de02\\Models\\ChuNguyenKhanhThien231220914De02Context.cs",
+              "RelativeDocumentMoniker": "cnkt_231220914_de02\\Models\\ChuNguyenKhanhThien231220914De02Context.cs",
+              "ToolTip": "D:\\LinhTinh\\cnkt_231220914_de02\\cnkt_231220914_de02\\Models\\ChuNguyenKhanhThien231220914De02Context.cs",
+              "RelativeToolTip": "cnkt_231220914_de02\\Models\\ChuNguyenKhanhThien231220914De02Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T03:40:37.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "cnkt_231220914_de02",
+              "DocumentMoniker": "D:\\LinhTinh\\cnkt_231220914_de02\\cnkt_231220914_de02\\cnkt_231220914_de02.csproj",
+              "RelativeDocumentMoniker": "cnkt_231220914_de02\\cnkt_231220914_de02.csproj",
+              "ToolTip": "D:\\LinhTinh\\cnkt_231220914_de02\\cnkt_231220914_de02\\cnkt_231220914_de02.csproj",
+              "RelativeToolTip": "cnkt_231220914_de02\\cnkt_231220914_de02.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-24T03:35:29.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\LinhTinh\\cnkt_231220914_de02\\cnkt_231220914_de02\\appsettings.json",
+              "RelativeDocumentMoniker": "cnkt_231220914_de02\\appsettings.json",
+              "ToolTip": "D:\\LinhTinh\\cnkt_231220914_de02\\cnkt_231220914_de02\\appsettings.json",
+              "RelativeToolTip": "cnkt_231220914_de02\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-24T03:32:33.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "cnktAbout.cshtml",
+              "DocumentMoniker": "D:\\LinhTinh\\cnkt_231220914_de02\\cnkt_231220914_de02\\Views\\cnktHome\\cnktAbout.cshtml",
+              "RelativeDocumentMoniker": "cnkt_231220914_de02\\Views\\cnktHome\\cnktAbout.cshtml",
+              "ToolTip": "D:\\LinhTinh\\cnkt_231220914_de02\\cnkt_231220914_de02\\Views\\cnktHome\\cnktAbout.cshtml",
+              "RelativeToolTip": "cnkt_231220914_de02\\Views\\cnktHome\\cnktAbout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T03:29:49.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\LinhTinh\\cnkt_231220914_de02\\cnkt_231220914_de02\\Program.cs",
+              "RelativeDocumentMoniker": "cnkt_231220914_de02\\Program.cs",
+              "ToolTip": "D:\\LinhTinh\\cnkt_231220914_de02\\cnkt_231220914_de02\\Program.cs",
+              "RelativeToolTip": "cnkt_231220914_de02\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T03:13:30.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_cnktLayout.cshtml",
+              "DocumentMoniker": "D:\\LinhTinh\\cnkt_231220914_de02\\cnkt_231220914_de02\\Views\\Shared\\_cnktLayout.cshtml",
+              "RelativeDocumentMoniker": "cnkt_231220914_de02\\Views\\Shared\\_cnktLayout.cshtml",
+              "ToolTip": "D:\\LinhTinh\\cnkt_231220914_de02\\cnkt_231220914_de02\\Views\\Shared\\_cnktLayout.cshtml",
+              "RelativeToolTip": "cnkt_231220914_de02\\Views\\Shared\\_cnktLayout.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T03:11:13.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "cnktHomeController.cs",
+              "DocumentMoniker": "D:\\LinhTinh\\cnkt_231220914_de02\\cnkt_231220914_de02\\Controllers\\cnktHomeController.cs",
+              "RelativeDocumentMoniker": "cnkt_231220914_de02\\Controllers\\cnktHomeController.cs",
+              "ToolTip": "D:\\LinhTinh\\cnkt_231220914_de02\\cnkt_231220914_de02\\Controllers\\cnktHomeController.cs",
+              "RelativeToolTip": "cnkt_231220914_de02\\Controllers\\cnktHomeController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T03:07:29.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\LinhTinh\\cnkt_231220914_de02\\cnkt_231220914_de02\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "cnkt_231220914_de02\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\LinhTinh\\cnkt_231220914_de02\\cnkt_231220914_de02\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "cnkt_231220914_de02\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T03:07:34.574Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 187,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

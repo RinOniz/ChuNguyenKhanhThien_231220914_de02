@@ -1,0 +1,54 @@
+﻿@model cnkt_231220914_de02.Models.CnktCatalog
+
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit</h1>
+
+<h4>CnktCatalog</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Edit">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="CnktId" />
+            <div class="form-group">
+                <label asp-for="CnktCateName" class="control-label"></label>
+                <input asp-for="CnktCateName" class="form-control" />
+                <span asp-validation-for="CnktCateName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="CnktCatePrice" class="control-label"></label>
+                <input asp-for="CnktCatePrice" class="form-control" />
+                <span asp-validation-for="CnktCatePrice" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="CnktCateQty" class="control-label"></label>
+                <input asp-for="CnktCateQty" class="form-control" />
+                <span asp-validation-for="CnktCateQty" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="CnktPicture" class="control-label"></label>
+                <input asp-for="CnktPicture" class="form-control" />
+                <span asp-validation-for="CnktPicture" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="CnktCateActive" class="control-label"></label>
+                <input asp-for="CnktCateActive" class="form-control" />
+                <span asp-validation-for="CnktCateActive" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

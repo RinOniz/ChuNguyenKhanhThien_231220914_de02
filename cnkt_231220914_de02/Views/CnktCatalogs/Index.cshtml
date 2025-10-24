@@ -1,0 +1,59 @@
+﻿@model IEnumerable<cnkt_231220914_de02.Models.CnktCatalog>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.CnktCateName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.CnktCatePrice)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.CnktCateQty)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.CnktPicture)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.CnktCateActive)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.CnktCateName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.CnktCatePrice)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.CnktCateQty)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.CnktPicture)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.CnktCateActive)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.CnktId">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.CnktId">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.CnktId">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
